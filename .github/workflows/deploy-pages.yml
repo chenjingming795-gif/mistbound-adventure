@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "mistbound_adventure_mobile_web_v0.4.0.zip"
+      - "mistbound_adventure_v0.4.0.zip"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -33,7 +33,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p site extracted
-          unzip -q mistbound_adventure_mobile_web_v0.4.0.zip -d extracted
+          unzip -q mistbound_adventure_v0.4.0.zip -d extracted
           cp -R extracted/mistbound_adventure/. site/
           test -f site/index.html
           test -f site/game.js
